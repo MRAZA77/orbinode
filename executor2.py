@@ -4,7 +4,7 @@ import sys
 import xml.etree.ElementTree as ET
 
 # Configuration (optionally pass a port: python3 executor.py 5001)
-HOST = '127.0.0.1'
+HOST = '192.168.56.11'
 PORT = 5500
 
 # 1. Start the server
