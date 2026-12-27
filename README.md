@@ -73,24 +73,29 @@ Response:
 
 ## Getting started
 
-You need Python 3, Vagrant and a supported virtual machine provider.
+You need Python 3, Vagrant and VirtualBox.
 
-1. Start the virtual machines:
+1. Start both virtual machines:
 
    ```bash
    vagrant up
    ```
 
-2. Run the matching executor on each node:
+2. In a new terminal, start the first executor:
 
    ```bash
-   python3 executor1.py   # on node 1
-   python3 executor2.py   # on node 2
+   vagrant ssh host1
+   python3 /vagrant/executor1.py
    ```
 
-3. Check that `inventory.txt` matches each node’s IP address and port.
+3. In another terminal, start the second:
 
-4. On the controller, run:
+   ```bash
+   vagrant ssh host2
+   python3 /vagrant/executor2.py
+   ```
+
+4. From the project folder on your computer, run the dispatcher:
 
    ```bash
    python3 dispatcher.py
