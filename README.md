@@ -1,4 +1,4 @@
-<h1><img src="orbinode_logo.png" alt="" width="80" align="left">OrbiNode - Remote Task Dispatcher Engine</h1>
+<h1><img src="orbinode_logo.png" alt="" width="60" align="left">OrbiNode - Remote Task Dispatcher Engine</h1>
 
 A lightweight remote task runner. One controller hands Bash scripts to a set of Linux nodes, each node runs its script, and the result comes back over the network.
 
