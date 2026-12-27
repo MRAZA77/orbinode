@@ -23,6 +23,8 @@ flowchart LR
 3. The node runs the script and captures its output.
 4. It replies with the status and either `stdout` (success) or `stderr` (failure).
 
+If a node can’t be reached, the dispatcher passes the task to the next one in line.
+
 ## Protocol
 
 Request:
